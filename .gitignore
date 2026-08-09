@@ -1,0 +1,21 @@
+# Compiled binaries and executables
+*.exe
+*.out
+*.app
+file_organizer
+
+# Object files and build outputs
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# IDE and Editor settings
+.vscode/
+.vs/
+.idea/
+*.suo
+
+# OS generated files
+.DS_Store
+Thumbs.db
