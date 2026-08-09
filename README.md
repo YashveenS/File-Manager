@@ -12,7 +12,7 @@
 
 As students and developers, our `Downloads` and `Desktop` folders quickly become chaotic graveyards of unsorted PDFs, images, archives, and code files. 
 
-This project solves workspace clutter by scanning any target directory, identifying files by their extension, and automatically moving them into organized category subfolders (e.g., `/Documents`, `/Images`, `/Videos`, `/Archives`).
+This tool solves workspace clutter by scanning any target directory, identifying files by their extension, and automatically moving them into organized category subfolders (e.g., `/Documents`, `/Images`, `/Videos`, `/Archives`).
 
 ---
 
@@ -26,11 +26,19 @@ This project solves workspace clutter by scanning any target directory, identify
 
 ---
 
-## 📂 How It Categorizes Files
+## 📦 Ready-to-Use Windows Download
 
-The application automatically maps extensions into clean category folders:
+Don't want to set up a C++ compiler? You can download the pre-compiled executable directly:
 
-| Folder Name | Extensions Handled |
+👉 **[Download file_organizer.exe](https://github.com/YashveenS/File-Manager/releases)**
+
+---
+
+## 📂 File Categorization Rules
+
+The CLI automatically maps file extensions into the following clean category folders:
+
+| Subfolder | Extensions Handled |
 | :--- | :--- |
 | **📁 Documents** | `.pdf`, `.docx`, `.doc`, `.txt`, `.pptx`, `.xlsx` |
 | **🖼️ Images** | `.jpg`, `.jpeg`, `.png`, `.gif`, `.svg`, `.webp` |
@@ -42,7 +50,7 @@ The application automatically maps extensions into clean category folders:
 
 ---
 
-## 🛠️ Getting Started
+
 
 ### Prerequisites
 
@@ -53,9 +61,4 @@ You need a C++ compiler supporting C++17:
 
 ---
 
-### 📥 Installation & Setup
 
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/YOUR_USERNAME/file-organizer-cpp.git](https://github.com/YOUR_USERNAME/file-organizer-cpp.git)
-   cd file-organizer-cpp
